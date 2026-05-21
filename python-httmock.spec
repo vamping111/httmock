@@ -7,7 +7,7 @@
 Name: python-%{pkgname}
 Summary: %{sum}
 Version: 1.3.0
-Release: 2.ROCKIT6%{?dist}
+Release: 2.ROCKIT7Test%{?dist}
 License: Apache License, Version 2.0
 
 Group: Development/Testing
